@@ -1377,6 +1377,28 @@
         .contact-item h4 { font-size: 0.82rem; font-weight: 600; color: rgba(255, 255, 255, 0.9); }
         .contact-item p { font-size: 0.7rem; color: rgba(255, 255, 255, 0.52); word-break: break-all; }
 
+        .contact-multi-links {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 4px 6px;
+            font-size: 0.7rem;
+            color: rgba(255, 255, 255, 0.52);
+            margin-top: 2px;
+        }
+
+        .contact-multi-links a {
+            color: rgba(255, 255, 255, 0.76);
+            text-decoration: none;
+            word-break: break-all;
+            transition: color 0.2s ease;
+        }
+
+        .contact-multi-links a:hover {
+            color: #00D4AA;
+            text-decoration: underline;
+        }
+
         .contact-actions-row {
             display: flex;
             gap: 8px;
@@ -1729,7 +1751,7 @@
                     <span class="stat-lbl">Years Exp</span>
                 </div>
                 <div class="stat-card">
-                    <span class="stat-num">6+</span>
+                    <span class="stat-num">8+</span>
                     <span class="stat-lbl">Projects</span>
                 </div>
                 <div class="stat-card">
@@ -1795,8 +1817,9 @@
                 <strong>📖 My AI Full-Stack Journey (2021–Present):</strong> I recently completed my
                 <strong>AI Full-Stack Developer Course</strong> using <strong>HTML, CSS, JavaScript</strong> (frontend)
                 and <strong>Python Django</strong> (backend), alongside React JS, React Native, AWS, and MySQL —
-                building live full-stack projects like <strong>Organic Farm Trust Hub</strong>,
-                <strong>Medicare Clinic System</strong>, and <strong>Aari Stock Management System</strong>.
+                building live full-stack projects like <strong>Guna Tours &amp; Travels</strong>,
+                <strong>Organic Farm Trust Hub</strong>, <strong>Aari Stock Management System</strong>,
+                <strong>Medicare Clinic System</strong>, and <strong>MRA Translator Hub</strong>.
             </div>
 
             <div class="about-features fade-up">
@@ -1938,8 +1961,8 @@
                 <div class="exp-company">HTML, CSS, JS · Python Django · React · Render &amp; AWS</div>
                 <ul>
                     <li>Completed AI Full-Stack Developer certification (HTML, CSS, JS, Python Django)</li>
-                    <li>Deployed live Django apps on Render (Organic Farm Trust Hub &amp; Medicare Clinic)</li>
-                    <li>Built Aari Stock Management System with Django backend &amp; React Native</li>
+                    <li>Built &amp; deployed live Django apps on Render (Guna Tours &amp; Travels, Organic Farm Trust Hub, Aari Stock Management System &amp; Medicare Clinic)</li>
+                    <li>Developed React Native mobile apps (Guna Tours &amp; Aari Fashion World) and MRA Translator Hub</li>
                     <li>Cloud deployment with Render, AWS (EC2, S3, RDS), PostgreSQL &amp; MySQL</li>
                 </ul>
             </div>
@@ -1992,6 +2015,27 @@
                 <button type="button" class="filter-btn active" data-filter="all">All</button>
                 <button type="button" class="filter-btn" data-filter="fullstack">Django &amp; Web</button>
                 <button type="button" class="filter-btn" data-filter="enterprise">Java Banking</button>
+            </div>
+
+            <div class="proj-card fade-up" data-category="fullstack">
+                <div class="proj-card-header">
+                    <div class="proj-icon" style="background:rgba(56,189,248,.14);color:#38BDF8">
+                        <i class="fas fa-bus"></i>
+                    </div>
+                    <h3>Guna Tours &amp; Travels</h3>
+                </div>
+                <p>All-India car, van, and luxury bus booking platform (Django web app &amp; React Native mobile app) featuring Tamil/English bilingual UI, bulk tour offers, Razorpay payments (UPI, Net Banking, Card, COD), SMS/Email alerts, and customer video reviews.</p>
+                <div class="proj-tags">
+                    <span>Python</span><span>Django</span><span>React Native</span><span>Razorpay</span><span>Render</span>
+                </div>
+                <div class="proj-links">
+                    <a href="https://guna-tour-travels.onrender.com" target="_blank" rel="noopener" class="proj-link-btn live">
+                        <i class="fas fa-external-link-alt"></i> Live Demo
+                    </a>
+                    <a href="https://github.com/natareka/guna-tour-travels" target="_blank" rel="noopener" class="proj-link-btn github">
+                        <i class="fab fa-github"></i> Source Code
+                    </a>
+                </div>
             </div>
 
             <div class="proj-card fade-up" data-category="fullstack">
@@ -2275,22 +2319,28 @@
                 <div class="sec-line"></div>
             </div>
 
-            <a href="mailto:rekamca7@gmail.com" class="contact-item fade-up">
+            <div class="contact-item fade-up">
                 <div class="contact-icon" style="background:rgba(108,99,255,.14);color:#8B85FF"><i class="fas fa-envelope"></i></div>
-                <div><h4>Email</h4><p>rekamca7@gmail.com</p></div>
-            </a>
-            <a href="mailto:reka_bes@yahoo.co.in" class="contact-item fade-up">
-                <div class="contact-icon" style="background:rgba(0,212,170,.14);color:#00D4AA"><i class="fas fa-at"></i></div>
-                <div><h4>Alternate Email</h4><p>reka_bes@yahoo.co.in</p></div>
-            </a>
-            <a href="https://wa.me/6581339065" target="_blank" rel="noopener" class="contact-item fade-up">
+                <div>
+                    <h4>Email</h4>
+                    <div class="contact-multi-links">
+                        <a href="mailto:rekamca7@gmail.com">rekamca7@gmail.com</a>
+                        <span>&amp;</span>
+                        <a href="mailto:reka_bes@yahoo.co.in">reka_bes@yahoo.co.in</a>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-item fade-up">
                 <div class="contact-icon" style="background:rgba(37,211,102,.14);color:#25D366"><i class="fab fa-whatsapp"></i></div>
-                <div><h4>WhatsApp (Singapore)</h4><p>+65 8133 9065</p></div>
-            </a>
-            <a href="https://wa.me/919597800784" target="_blank" rel="noopener" class="contact-item fade-up">
-                <div class="contact-icon" style="background:rgba(37,211,102,.14);color:#25D366"><i class="fab fa-whatsapp"></i></div>
-                <div><h4>WhatsApp (India)</h4><p>+91 9597800784</p></div>
-            </a>
+                <div>
+                    <h4>WhatsApp (SG / India)</h4>
+                    <div class="contact-multi-links">
+                        <a href="https://wa.me/6581339065" target="_blank" rel="noopener">+65 8133 9065 (SG)</a>
+                        <span>/</span>
+                        <a href="https://wa.me/919597800784" target="_blank" rel="noopener">+91 95978 00784 (India)</a>
+                    </div>
+                </div>
+            </div>
             <a href="https://www.linkedin.com/in/reka-natarajan" target="_blank" rel="noopener" class="contact-item fade-up">
                 <div class="contact-icon" style="background:rgba(10,102,194,.16);color:#3b94f0"><i class="fab fa-linkedin-in"></i></div>
                 <div><h4>LinkedIn</h4><p>linkedin.com/in/reka-natarajan</p></div>
@@ -2299,13 +2349,13 @@
                 <div class="contact-icon" style="background:rgba(255,255,255,.08);color:#fff"><i class="fab fa-github"></i></div>
                 <div><h4>GitHub</h4><p>github.com/natareka</p></div>
             </a>
+            <a href="https://guna-tour-travels.onrender.com" target="_blank" rel="noopener" class="contact-item fade-up">
+                <div class="contact-icon" style="background:rgba(56,189,248,.14);color:#38BDF8"><i class="fas fa-bus"></i></div>
+                <div><h4>Live: Guna Tours &amp; Travels</h4><p>guna-tour-travels.onrender.com</p></div>
+            </a>
             <a href="https://organic-farm-trust-hub.onrender.com" target="_blank" rel="noopener" class="contact-item fade-up">
                 <div class="contact-icon" style="background:rgba(76,175,80,.14);color:#4CAF50"><i class="fas fa-seedling"></i></div>
                 <div><h4>Live: Organic Farm Trust Hub</h4><p>organic-farm-trust-hub.onrender.com</p></div>
-            </a>
-            <a href="https://medicare-clinic-backend-1.onrender.com" target="_blank" rel="noopener" class="contact-item fade-up">
-                <div class="contact-icon" style="background:rgba(33,150,243,.14);color:#2196F3"><i class="fas fa-hospital"></i></div>
-                <div><h4>Live: Medicare Clinic System</h4><p>medicare-clinic-backend-1.onrender.com</p></div>
             </a>
 
             <div class="contact-actions-row fade-up">
